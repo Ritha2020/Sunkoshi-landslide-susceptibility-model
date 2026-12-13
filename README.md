@@ -4,22 +4,33 @@ This repository is made publicly available to ensure transparency, reproducibili
 
 Repository Contents 
 Preprocessing scripts for landslide conditioning factors
+
 Deep learning models: DNN, BPNN, RNN, and 2D-CNN
+
 Hybrid ensemble machine learning models: Voting, Stacking, Hybrid Bagging–Boosting, and Meta-learning
+
 Model evaluation scripts, including 5-fold spatial block cross-validation (2 km × 2 km blocks) and ROC–AUC analysis
+
 SHAP-based interpretation of the final DNN model
+
 Susceptibility mapping scripts and post-hoc PS-InSAR comparison
 
 Study Area
 The study focuses on the upper Sunkoshi River basin, Nepal, a tectonically active Himalayan region characterized by:
- Steep topography
+
+Steep topography
+
 Complex lithology
+
 High seismicity
+
 Intense monsoonal rainfall
+
 Frequent landslide activity along river corridors and major highways
 
  Methodological Framework
  The workflow consists of the following steps:
+ 
 .Compile the landslide inventory (2000–2024) from satellite image interpretation and field surveys, and add an equal number of non-landslide points sampled outside a 500 m buffer around mapped landslides.
 
 Derive and preprocess the landslide conditioning factors (LCFs) from 22 candidates.
