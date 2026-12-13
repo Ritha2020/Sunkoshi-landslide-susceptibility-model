@@ -21,11 +21,19 @@ Frequent landslide activity along river corridors and major highways
  Methodological Framework
  The workflow consists of the following steps:
 .Compile the landslide inventory (2000–2024) from satellite image interpretation and field surveys, and add an equal number of non-landslide points sampled outside a 500 m buffer around mapped landslides.
+
 Derive and preprocess the landslide conditioning factors (LCFs) from 22 candidates.
+
 Remove redundant factors using Pearson correlation analysis and check the remaining 18 factors with VIF and tolerance (TOL).
+
 .Deep learning models: DNN, BPNN, RNN, and 2D-CNN
+
 .Hybrid ensemble models: Voting, Stacking, Hybrid Bagging–Boosting, and Meta-learning
+
 .Assess the models with 5-fold spatial block cross-validation, using accuracy, precision, recall, F1-score, Cohen's kappa, and ROC–AUC.
+
 .Explain the final DNN with SHAP.
+
 .Generate susceptibility maps and classify them into five classes using fixed thresholds (0.2, 0.4, 0.6, 0.8).
+
 .Compare the DNN susceptibility map with Sentinel-1 PS-InSAR deformation (2024) as qualitative corroboration. PS-InSAR is not used as a model input and does not constitute independent validation.
